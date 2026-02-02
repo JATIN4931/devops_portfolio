@@ -3,6 +3,20 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import ClientBody from "@/components/ClientBody";
 
+// Polyfill for localStorage on the server to prevent dependencies from crashing
+if (typeof window === "undefined") {
+  if (typeof global.localStorage === "undefined" || typeof global.localStorage.getItem !== "function") {
+    (global as any).localStorage = {
+      getItem: () => null,
+      setItem: () => {},
+      removeItem: () => {},
+      clear: () => {},
+      length: 0,
+      key: () => null,
+    };
+  }
+}
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
