@@ -32,10 +32,65 @@ export default function ProjectsSection() {
       github: 'https://github.com/JATIN4931/devops_portfolio',
       live: '#',
       featured: true
+    },
+    {
+      id: '2',
+      title: 'Docker Containerization Project',
+      description: 'Learning project: Containerizing applications with Docker, including multi-stage builds and optimization.',
+      longDescription: 'Hands-on Docker project focusing on containerizing various applications using best practices. Includes multi-stage builds for optimization, Docker Compose for multi-container applications, and container orchestration fundamentals. Demonstrates understanding of containerization concepts and deployment strategies.',
+      image: '/api/placeholder/400/250',
+      technologies: ['Docker', 'Docker Compose', 'Linux', 'Bash', 'Nginx'],
+      category: 'Containerization',
+      github: 'https://github.com/JATIN4931/docker-project',
+      featured: true
+    },
+    {
+      id: '3',
+      title: 'Kubernetes Learning Lab',
+      description: 'Academic project: Kubernetes cluster setup and application deployment with monitoring and scaling.',
+      longDescription: 'Comprehensive Kubernetes learning project involving cluster setup, application deployment, and management. Includes pod management, service configuration, ingress controllers, and horizontal pod autoscaling. Demonstrates container orchestration skills and cloud-native application deployment.',
+      image: '/api/placeholder/400/250',
+      technologies: ['Kubernetes', 'YAML', 'Helm', 'kubectl', 'Monitoring'],
+      category: 'Orchestration',
+      github: 'https://github.com/JATIN4931/k8s-learning',
+      featured: true
+    },
+    {
+      id: '4',
+      title: 'CI/CD Pipeline with GitHub Actions',
+      description: 'Learning project: Automated CI/CD pipeline using GitHub Actions for testing, building, and deploying applications.',
+      longDescription: 'Automated CI/CD pipeline implementation using GitHub Actions for continuous integration and deployment. Features automated testing, code quality checks, security scanning, and multi-environment deployments. Demonstrates modern DevOps practices and automation skills.',
+      image: '/api/placeholder/400/250',
+      technologies: ['GitHub Actions', 'YAML', 'Docker', 'Testing', 'Automation'],
+      category: 'CI/CD',
+      github: 'https://github.com/JATIN4931/ci-cd-pipeline',
+      featured: false
+    },
+    {
+      id: '5',
+      title: 'Infrastructure as Code with Terraform',
+      description: 'Learning project: AWS infrastructure provisioning using Terraform with modules and best practices.',
+      longDescription: 'Infrastructure as Code project using Terraform to provision and manage AWS cloud infrastructure. Includes modular design, state management, and infrastructure automation. Demonstrates cloud infrastructure skills and infrastructure automation best practices.',
+      image: '/api/placeholder/400/250',
+      technologies: ['Terraform', 'AWS', 'HCL', 'CloudFormation', 'IAM'],
+      category: 'Infrastructure',
+      github: 'https://github.com/JATIN4931/terraform-aws',
+      featured: false
+    },
+    {
+      id: '6',
+      title: 'Monitoring Stack Implementation',
+      description: 'Academic project: Setting up comprehensive monitoring using Prometheus, Grafana, and alerting systems.',
+      longDescription: 'Complete monitoring stack implementation using Prometheus for metrics collection, Grafana for visualization, and AlertManager for notifications. Includes custom dashboards, alerting rules, and infrastructure monitoring. Demonstrates observability and monitoring expertise.',
+      image: '/api/placeholder/400/250',
+      technologies: ['Prometheus', 'Grafana', 'AlertManager', 'Docker', 'YAML'],
+      category: 'Monitoring',
+      github: 'https://github.com/JATIN4931/monitoring-stack',
+      featured: false
     }
   ];
 
-  const categories = ['All', 'Web Development'];
+  const categories = ['All', 'Web Development', 'Containerization', 'Orchestration', 'CI/CD', 'Infrastructure', 'Monitoring'];
 
   const filteredProjects = selectedCategory === 'All' 
     ? projects 
